@@ -5,8 +5,6 @@
     "cmd-alt-h": "app.hide_others",
     "cmd-m": "window.minimize",
     "cmd-t": "tab.new",
-    // スペースじゃなくペインのみ閉じる
-    "cmd-w": "pane.close",
     "ctrl-tab": "tab.next",
     "ctrl-shift-tab": "tab.prev",
     "cmd-shift-]": "tab.next",
@@ -59,8 +57,13 @@
     "ctrl-7": "space.select:7",
     "ctrl-8": "space.select:8",
     "ctrl-9": "space.select:9",
-    // rename pane
-    "cmd-shift-r": "pane.rename"
+    // 以下カスタムの分
+    "cmd-w": "pane.close",
+    "cmd-shift-r": "pane.rename",
+    "cmd-shift-e": {
+      "command": "mod.open",
+      "args": { "name": "equalize" }
+    }
   },
   "terminal": {
     "cmd-f": "terminal.search",
