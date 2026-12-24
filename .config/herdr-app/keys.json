@@ -57,7 +57,6 @@
     "ctrl-7": "space.select:7",
     "ctrl-8": "space.select:8",
     "ctrl-9": "space.select:9",
-    // 以下カスタムの分
     "cmd-w": "pane.close",
     "cmd-shift-r": "pane.rename",
     "cmd-shift-e": {
